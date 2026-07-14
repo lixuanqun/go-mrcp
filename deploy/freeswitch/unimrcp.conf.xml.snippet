@@ -1,0 +1,12 @@
+<!-- Snippet for conf/autoload_configs/unimrcp.conf.xml -->
+<configuration name="unimrcp.conf" description="UniMRCP Client">
+  <settings>
+    <param name="default-tts-profile" value="go-mrcp"/>
+    <param name="default-asr-profile" value="go-mrcp"/>
+    <param name="log-level" value="DEBUG"/>
+    <param name="enable-profile-events" value="true"/>
+  </settings>
+  <profiles>
+    <X-PRE-PROCESS cmd="include" data="../mrcp_profiles/*.xml"/>
+  </profiles>
+</configuration>

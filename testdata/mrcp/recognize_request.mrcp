@@ -1,0 +1,9 @@
+MRCP/2.0 486 RECOGNIZE 1
+Channel-Identifier: 1A2B3C@speechrecog
+Content-Type: application/srgs+xml
+Content-Length: 120
+
+<?xml version="1.0"?>
+<grammar xmlns="http://www.w3.org/2001/06/grammar" root="main" xml:lang="en-US">
+  <rule id="main">yes</rule>
+</grammar>

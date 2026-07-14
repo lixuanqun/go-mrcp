@@ -1,0 +1,9 @@
+go-mrcp
+Copyright 2026 go-mrcp contributors
+
+This product includes software developed by the go-mrcp contributors.
+
+Third-party acknowledgments:
+- MRCPv2 protocol defined by IETF RFC 6787
+- Architectural inspiration from the UniMRCP project (Apache License 2.0)
+- Interop target: FreeSWITCH mod_unimrcp

@@ -1,0 +1,21 @@
+<!-- FreeSWITCH MRCPv2 profile pointing at go-mrcp server -->
+<include>
+  <profile name="go-mrcp" version="2">
+    <param name="client-ip" value="auto"/>
+    <param name="client-port" value="5090"/>
+    <param name="server-ip" value="127.0.0.1"/>
+    <param name="server-port" value="8060"/>
+    <param name="sip-transport" value="udp"/>
+    <param name="ua-name" value="FreeSWITCH"/>
+    <param name="sdp-origin" value="FreeSWITCH"/>
+    <param name="rtp-ip" value="auto"/>
+    <param name="rtp-port-min" value="4000"/>
+    <param name="rtp-port-max" value="5000"/>
+    <param name="codecs" value="PCMU PCMA"/>
+    <param name="jsgf-mime-type" value="application/jsgf"/>
+    <synthparams>
+    </synthparams>
+    <recogparams>
+    </recogparams>
+  </profile>
+</include>
