@@ -1,9 +1,9 @@
 go-mrcp
-Copyright 2026 go-mrcp contributors
+Copyright (c) 2026 go-mrcp contributors
 
-This product includes software developed by the go-mrcp contributors.
-
-Third-party acknowledgments:
+Third-party acknowledgments (not subject to this project's license terms
+beyond fair attribution):
 - MRCPv2 protocol defined by IETF RFC 6787
-- Architectural inspiration from the UniMRCP project (Apache License 2.0)
+- Architectural inspiration from the UniMRCP project
 - Interop target: FreeSWITCH mod_unimrcp
+- Inspired by the Go SIP ecosystem (e.g. sipgo)

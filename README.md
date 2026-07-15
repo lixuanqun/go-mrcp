@@ -1,6 +1,6 @@
 # go-mrcp
 
-[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+[![License](https://img.shields.io/badge/License-BSD_2--Clause-orange.svg)](LICENSE)
 [![Go Reference](https://pkg.go.dev/badge/github.com/lixuanqun/go-mrcp.svg)](https://pkg.go.dev/github.com/lixuanqun/go-mrcp)
 [![Go Report Card](https://goreportcard.com/badge/github.com/lixuanqun/go-mrcp)](https://goreportcard.com/report/github.com/lixuanqun/go-mrcp)
 
@@ -131,7 +131,7 @@ Good first areas: parser edge cases, SDP attribute coverage, engine adapters, di
 
 ## License
 
-Licensed under the [Apache License 2.0](LICENSE).
+Licensed under the [BSD 2-Clause License](LICENSE).
 
 ## Acknowledgments
 

@@ -62,8 +62,8 @@ Please include:
 
 ## Code of conduct
 
-Be respectful and constructive. Harassment or bad-faith behavior will not be tolerated. (Formal CoC may be added later; Apache Way / OSS norms apply.)
+Be respectful and constructive. Harassment or bad-faith behavior will not be tolerated. (Formal CoC may be added later; standard OSS norms apply.)
 
 ## License
 
-By contributing, you agree that your contributions are licensed under the **Apache License 2.0**.
+By contributing, you agree that your contributions are licensed under the **BSD 2-Clause License**.

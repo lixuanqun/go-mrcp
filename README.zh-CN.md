@@ -1,6 +1,6 @@
 # go-mrcp
 
-[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+[![License](https://img.shields.io/badge/License-BSD_2--Clause-orange.svg)](LICENSE)
 
 纯 Go 实现的 **MRCPv2 Server**（[RFC 6787](https://datatracker.ietf.org/doc/html/rfc6787)），目标对接 FreeSWITCH [`mod_unimrcp`](https://github.com/freeswitch/mod_unimrcp)。
 
@@ -38,4 +38,4 @@ FreeSWITCH 配置样例见 `deploy/freeswitch/`。
 
 ## 许可证
 
-[Apache License 2.0](LICENSE)
+[BSD 2-Clause License](LICENSE)
